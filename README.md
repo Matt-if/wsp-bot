@@ -1,0 +1,2 @@
+# wsp_bot
+A WhatsApp bot built using Python and Twilio. This bot can automate various tasks on a WhatsApp Chat, such as sending and responding messages, to provide information or perform actions based on the content of the messages.
